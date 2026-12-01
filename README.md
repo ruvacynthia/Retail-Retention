@@ -110,7 +110,7 @@ streamlit run app/app.py        # open the app locally
 - [x] 04 Churn models and drivers
 - [x] 05 Budget targeting simulation
 - [x] 06 Streamlit app
-- [ ] Deploy app and add live link
+- [x] Deploy app and add live link
 - [ ] One-page memo
 
 ---
