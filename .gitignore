@@ -1,0 +1,17 @@
+# Python / Jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Data (too large for GitHub; README explains how to download it)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Mac
+.DS_Store
+
+models/
+bi-demo/
