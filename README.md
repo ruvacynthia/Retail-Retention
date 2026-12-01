@@ -3,7 +3,7 @@
 
 > **Business question:** With a fixed retention budget, which customers should we send offers to, to protect the most revenue?
 
-**🔗 Live app:** [LINK COMING SOON](https://share.streamlit.io) · **Tools:** SQL (DuckDB), Python (pandas, scikit-learn, XGBoost, SHAP), Streamlit
+**🔗 Live app:** [cynthia-retention-targeting.streamlit.app](https://cynthia-retention-targeting.streamlit.app/)· **Tools:** SQL (DuckDB), Python (pandas, scikit-learn, XGBoost, SHAP), Streamlit
 
 <!-- After deploying, add a screenshot: save it as docs/app_screenshot.png and remove the arrows around the line below -->
 <!-- ![App screenshot](docs/app_screenshot.png) -->
